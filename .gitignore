@@ -1,0 +1,10 @@
+# Lean build output and fetched packages
+.lake/
+# Rust build output
+rust/target/
+# Fetched third-party sources (circomlib) and npm tools
+vendor/
+node_modules/
+# Compiled corpus, certificates and mutants
+build/
+.DS_Store
